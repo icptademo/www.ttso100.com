@@ -1,3 +1,9 @@
+---
+title: "Telegram 群组频道搜索导航 | ttso100.com"
+description: "ttso100.com 精选 Telegram 频道、群组、机器人索引导航，TG中文频道群组搜索指南。"
+layout: default
+---
+
 # ttso100.com SEO 内容库：Telegram 群组频道搜索导航
 
 网站定位（按首页标题）：精选 Telegram 频道、群组、机器人精品索引导航。

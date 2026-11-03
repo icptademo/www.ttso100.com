@@ -1,3 +1,9 @@
+---
+title: "Telegram 群组频道搜索导航：怎么快速找到中文频道、群组和机器人"
+description: "Telegram 群组频道搜索导航指南：按主题分类、区分频道群组机器人，快速找到中文频道和群组。"
+layout: default
+---
+
 # Telegram 群组频道搜索导航：怎么快速找到中文频道、群组和机器人
 
 关键词：telegram 群组频道搜索导航、Telegram 频道群组导航、Telegram 导航网站

@@ -1,3 +1,9 @@
+---
+title: "Telegram 搜索技巧与安全指南：找得到，更要加得安全"
+description: "Telegram 搜索技巧与安全指南：短关键词、分类筛选、判断可信链接，避免钓鱼和诈骗。"
+layout: default
+---
+
 # Telegram 搜索技巧与安全指南：找得到，更要加得安全
 
 关键词：Telegram 搜索技巧、怎么找 Telegram 频道、Telegram 群组查找方法

@@ -1,3 +1,9 @@
+---
+title: "TG中文频道群组搜索：中文用户怎么找 Telegram 频道和群组"
+description: "TG中文频道群组搜索指南：短关键词、主题分类、频道群组区分，快速找到中文 Telegram 频道和群组。"
+layout: default
+---
+
 # TG 中文频道群组搜索：中文用户怎么找 Telegram 频道和群组
 
 关键词：TG中文频道群组搜索、TG 中文频道搜索、Telegram 中文群组搜索、电报中文频道
